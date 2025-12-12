@@ -1,0 +1,10 @@
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\bin\Debug\net46\MGT2SpeedBoost.dll
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\bin\Debug\net46\MGT2SpeedBoost.pdb
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\obj\Debug\net46\MGT2SpeedBoost.csproj.AssemblyReference.cache
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\obj\Debug\net46\PluginInfo.cs
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\obj\Debug\net46\MGT2SpeedBoost.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\obj\Debug\net46\MGT2SpeedBoost.AssemblyInfoInputs.cache
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\obj\Debug\net46\MGT2SpeedBoost.AssemblyInfo.cs
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\obj\Debug\net46\MGT2SpeedBoost.csproj.CoreCompileInputs.cache
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\obj\Debug\net46\MGT2SpeedBoost.dll
+C:\Users\Bordin\Desktop\moddev\MGT2SpeedBoost\obj\Debug\net46\MGT2SpeedBoost.pdb
